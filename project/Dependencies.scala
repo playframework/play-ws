@@ -96,7 +96,7 @@ object Dependencies {
 
   // AHC 2 is an OAuth compatibility reference for tests only.
   // Production AHC 3 and its Netty classes come from the separate shaded jar.
-  val asyncHttpClient2Test = Seq("org.asynchttpclient" % "async-http-client" % "2.16.1" % Test)
+  val asyncHttpClient2Test = Seq("org.asynchttpclient" % "async-http-client" % "3.0.15" % Test)
 
   val testDependencies =
     (mockito ++ specsBuild ++ junitInterface ++ assertj ++ awaitility ++ slf4jtest ++ logback).map(_ % Test)
