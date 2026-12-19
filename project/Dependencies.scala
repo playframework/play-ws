@@ -13,7 +13,7 @@ object Dependencies {
 
   val assertj = Seq("org.assertj" % "assertj-core" % "3.27.7")
 
-  val awaitility = Seq("org.awaitility" % "awaitility" % "4.4.0")
+  val awaitility = Seq("org.awaitility" % "awaitility" % "4.4.1")
 
   val specsVersion = "4.20.9"
   val specsBuild   = Seq(
