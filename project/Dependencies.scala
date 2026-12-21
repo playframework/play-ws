@@ -21,11 +21,11 @@ object Dependencies {
 
   def resolveScalaVersion(version: String): String = scalaVersionAliases.getOrElse(version, version)
 
-  val logback = Seq("ch.qos.logback" % "logback-core" % "1.6.9")
+  val logback = Seq("ch.qos.logback" % "logback-core" % "1.6.10")
 
   val assertj = Seq("org.assertj" % "assertj-core" % "3.27.7")
 
-  val awaitility = Seq("org.awaitility" % "awaitility" % "4.4.0")
+  val awaitility = Seq("org.awaitility" % "awaitility" % "4.4.1")
 
   val specsVersion = "4.23.0"
   val specsBuild   = Seq(
