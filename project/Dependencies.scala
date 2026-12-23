@@ -50,7 +50,7 @@ object Dependencies {
 
   val oauth = Seq("oauth.signpost" % "signpost-core" % "2.1.1")
 
-  val cachecontrol = Seq("org.playframework" %% "cachecontrol" % "3.1.0-M3+31-3d25a064-SNAPSHOT")
+  val cachecontrol = Seq("org.playframework" %% "cachecontrol" % "3.1.0-M3+35-fb1e8551-SNAPSHOT")
 
   val asyncHttpClient = Seq("org.asynchttpclient" % "async-http-client" % "3.0.15")
 
